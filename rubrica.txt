@@ -1,0 +1,70 @@
+1^ contatto:
+
+cognome: Bianchi
+nome: Luca
+telefono: 3471112233
+mail: luca.bianchi@example.com
+
+2^ contatto:
+
+cognome: Bruno
+nome: Alessandro
+telefono: 3664443322
+mail: alessandro.bruno@example.com
+
+3^ contatto:
+
+cognome: Colombo
+nome: Francesca
+telefono: 3497778899
+mail: francesca.colombo@example.com
+
+4^ contatto:
+
+cognome: Esposito
+nome: Chiara
+telefono: 3209876543
+mail: chiara.esposito@example.com
+
+5^ contatto:
+
+cognome: Greco
+nome: Elena
+telefono: 0935123456
+mail: elena.greco@example.com
+
+6^ contatto:
+
+cognome: Marino
+nome: Sara
+telefono: 3271239876
+mail: sara.marino@example.com
+
+7^ contatto:
+
+cognome: Ricci
+nome: Marco
+telefono: +393401234567
+mail: marco.ricci@example.com
+
+8^ contatto:
+
+cognome: Romano
+nome: Giuseppe
+telefono: 3385554433
+mail: giuseppe.romano@example.com
+
+9^ contatto:
+
+cognome: Rossi
+nome: Anna
+telefono: 0934567890
+mail: anna.rossi@example.com
+
+10^ contatto:
+
+cognome: Rossi
+nome: Mario
+telefono: 3331234567
+mail: mario.rossi@example.com
+
